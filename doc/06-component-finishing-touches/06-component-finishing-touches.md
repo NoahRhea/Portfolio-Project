@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: Noah Rhea
+- **Dot Number**: rhea.67
+- **Due Date**: 12/9/2026
 
 ## Assignment Overview
 
@@ -307,18 +307,25 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I think I understand sofware development quite better in terms of Components and
+Interfaces. This assignment allowed me to better understand exactly how components
+are made and how everything works together.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+It definitely did surface some gaps in my knowledge. I can't think of everything
+off the top of my head right now but it definitely helped me better understand
+the purpose of kernel methods and secondary methods. I also learned how to use
+two new classes, enums and records.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I still love it. I actually think that this assignment made me like it even more
+because I had the freedom to do what I wanted to do which happens to be much
+more fun than doing what someone else tells you to do.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,25 +333,35 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I think I picked up skills in debugging in a way. I think I now understand
+what to do more when there is an error message. I also probably picked up a
+lot of skill in using java components as in class we work almost fully within
+osu stuff. Along with that, I picked up skills in java Interface and class
+creation I guess.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Java Debugging
+- Java Interface and Class Implementation
+- Java in general I guess.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+It really hasn't changed my opinion on the topic I've picked, although I do think
+that this assignment has affected my career trajectory as I have learned a lot
+about java and hopefully I can use this project on my resume.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I guess I could continue to work in Java and possibly add more to this project
+in the future. Jeremy Grifski is a pretty knowledgable guy, hopefully we can
+keep in touch :)
 
 ### Changelog
 
