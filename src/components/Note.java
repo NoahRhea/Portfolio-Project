@@ -1,3 +1,8 @@
+package components;
+
+/**
+ * The possible notes that could be found on the fretboard.
+ */
 public enum Note {
     /** Standard Notes in English music. */
     C, C_SHARP, D, D_SHARP, E, F, F_SHARP, G, G_SHARP, A, A_SHARP, B;
@@ -12,4 +17,9 @@ public enum Note {
     public static final Note A_FLAT = G_SHARP;
     /** B flat to A sharp. */
     public static final Note B_FLAT = A_SHARP;
+
+    @Override
+    public String toString() {
+        return this.name();
+    }
 }
